@@ -1,5 +1,6 @@
 📊 Retail Sales Performance Analysis Dashboard
 🚀 Project Overview
+
 An interactive Power BI dashboard developed to transform retail sales data into actionable business insights through data modeling, DAX, and dynamic visualizations. The project analyzes sales performance, target achievement, profitability, and regional trends using two interactive dashboard pages.
 🎯 Project Objectives
 Built using Power BI, Power Query, and DAX
