@@ -1,6 +1,6 @@
-# 📊 Retail Sales Performance Analysis Dashboard| PowerBI
+## 📊 Retail Sales Performance Analysis Dashboard| PowerBI
 
-# 🚀 Project Overview
+## 🚀 Project Overview
 
 An interactive Power BI dashboard developed to transform retail sales data into actionable business insights through data modeling, DAX, and dynamic visualizations. 
 The project analyzes sales performance, target achievement, profitability, and regional trends using two interactive dashboard pages.
@@ -16,7 +16,7 @@ The project analyzes sales performance, target achievement, profitability, and r
 * Matrix, Funnel, and Donut charts.
 
 * Designed to support data-driven decision-making and executive reporting.
-# 📊 Data Modeling
+## 📊 Data Modeling
 
 The datasets were connected using relationships to create a unified data model.
 
@@ -24,25 +24,25 @@ Relationships:
 
 * Order Details ↔ List of Orders (Order ID).
 * Sales Target ↔ Order Month (Derived Month Column.
-# 📄 Dashboard 1 – Sales Overview
+## 📄 Dashboard 1 – Sales Overview
 This dashboard provides a high-level overview of the business performance.
 
-# Key KPIs
+## Key KPIs
 * Total Sales
 * Sales Target
 * Order Count
 * Average Profit (Delhi)
-# Visualizations
+## Visualizations
 * Monthly Sales Trend (Line Chart)
 * Sales Target Achievement by Category (Clustered Column Chart)
 * Sales Distribution by Sub-Category (Treemap)
 * Interactive Slicers
 
-# 📄 Dashboard 2 – Profitability & Performance Analysis
+## 📄 Dashboard 2 – Profitability & Performance Analysis
 
 This dashboard focuses on profitability, order analysis, and target comparison.
 
-# Visualizations
+## Visualizations
 
 * Profit vs Quantity (Scatter Chart)
 * Maximum Profit Margin by Sub-Category (Donut Chart)
@@ -51,7 +51,7 @@ This dashboard focuses on profitability, order analysis, and target comparison.
 * Minimum Target by Category (Multi-row Card)
 
 
-# 🛠️ Tech Used
+## 🛠️ Tech Used
 
 Power BI • Power Query • DAX • Microsoft Excel • CSV • Data Modeling • Data Visualization
 
